@@ -1,4 +1,4 @@
-# Welcome to the Star-Wars-Rebellion-API wiki!
+# Welcome!
 
 This API is mainly focused on information on the game components for board game Star Wars Rebellion produced by FFG. This includes:
 
