@@ -6,11 +6,15 @@
 
 **Description**
 
+Description here
+
 ## POST
 
 **Endpoint**: /components/objectivecards
 
 **Description**
+
+Description here
 
 **JSON Request Values**
 
