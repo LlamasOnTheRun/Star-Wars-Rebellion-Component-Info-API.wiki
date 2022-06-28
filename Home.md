@@ -1,1 +1,18 @@
-Welcome to the Star-Wars-Rebellion-API wiki!
+# Welcome to the Star-Wars-Rebellion-API wiki!
+
+This API is mainly focused on information on the game components for board game Star Wars Rebellion produced by FFG. This includes:
+
+* Map Information (Such as Systems and Regions groupings)
+* Leaders skill set
+* Card Data (Objective Cards, Mission Cards, etc)
+* Miniature Unit Information (Health, Red/Black Die value, etc)
+* Ring Data
+
+We also draw associations between various components with JPA, such as providing leaders alongside mission cards, do to assignment giving a bonus value. This can be seen as well for systems and regions as well, as these grouping provide a idea of how the map will look like.
+
+We encourage you to explore our code, upcoming features in the projects tab, and git issues to understand or provide feedback on current issues with repo. 
+
+I would like to thank the below people for helping me see this application to fruition. I hope you learned a lot during the initial project creation, as I certainly did:
+
+* Alex Rojas @[alexrojas431](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-API/commits?author=alexrojas431)
+* Charles Alms @[hifly01](https://github.com/hifly01)
