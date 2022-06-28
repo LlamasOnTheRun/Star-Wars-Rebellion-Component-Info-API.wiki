@@ -1,12 +1,18 @@
 # Objective Cards 
 
-## Endpoints
+## GET
 
-### GET
+**Endpoint**: /components/objectivecards/all
 
-Endpoint:  /components/objectivecards/all
+**Description**
 
-### POST
+## POST
 
-Endpoint: /components/objectivecards
+**Endpoint**: /components/objectivecards
+
+**JSON Request Values**
+
+| Request Value | Description | Options |
+| ------------- | ----------- | ------- |
+| Request Value | Description | Options |
 
