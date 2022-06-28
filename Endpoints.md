@@ -1,11 +1,11 @@
-## Objective Cards 
+# Objective Cards 
 
-### Endpoints
+## Endpoints
 
 **GET /components/objectivecards/all**
 
-Description
+# Get All Description
 
 **POST /components/objectivecards**
 
-Description
+# Post Description
