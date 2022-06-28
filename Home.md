@@ -12,6 +12,8 @@ We also draw associations between various components with JPA, such as providing
 
 We encourage you to explore our code, upcoming features in the projects tab, and git issues to understand or provide feedback on current issues with repo. 
 
+# Special Shoutout
+
 I would like to thank the below people for helping me see this application to fruition. I hope you learned a lot during the initial project creation, as I certainly did:
 
 * Alex Rojas @[alexrojas431](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-API/commits?author=alexrojas431)
