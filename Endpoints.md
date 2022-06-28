@@ -2,9 +2,11 @@
 
 ## Endpoints
 
-### GET /components/objectivecards/all
+### GET
 
+Endpoint:  /components/objectivecards/all
 
+### POST
 
-### POST /components/objectivecards
+Endpoint: /components/objectivecards
 
