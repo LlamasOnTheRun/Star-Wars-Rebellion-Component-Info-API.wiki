@@ -10,6 +10,8 @@
 
 **Endpoint**: /components/objectivecards
 
+**Description**
+
 **JSON Request Values**
 
 | Request Value | Description | Options |
