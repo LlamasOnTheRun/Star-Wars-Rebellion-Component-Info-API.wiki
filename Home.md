@@ -21,4 +21,4 @@ I would like to thank the below people for helping me see this application to fr
 
 # Contributors
 
-Your git tag and name could be here if you contribute! Check out our [contribute page](url) to learn how!
+Your git tag and name could be here if you contribute! Check out our [contribute page](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/wiki/How-to-Contribute) to learn how!
