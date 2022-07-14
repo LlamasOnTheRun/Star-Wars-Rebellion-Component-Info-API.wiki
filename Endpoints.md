@@ -110,4 +110,30 @@ Fetches Mission Cards based on search criteria
 | minSkillNumRequired | The minimum skill number that must be equal to or greater than the Leaders skill value for card to activate | Any Integer Greater than zero. Needs exact number in search |
 | faction | The faction the card belongs to | String of "IMPERIAL" or "REBEL" (Case Sensitive) |
 | isStartingCard | Mission Cards that you start with and return back to your hand after use | True or False |
-| totalInDeck | Num of cards in deck | Any Integer Greater than zero. Needs exact number in search |
+| totalInDeck | Number of associated cards in deck | Any Integer Greater than zero. Needs exact number in search |
+
+# Project Cards
+
+## GET
+
+**Endpoint**: /components/projectcards/all
+
+**Description**
+
+Will fetch all Project Cards for the Empire faction
+
+## POST
+
+**Endpoint**: /components/projectcards
+
+**Description**
+
+Fetches Project Cards based on search criteria
+
+**JSON Request Values**
+
+| Request Value | Description | Valid Options |
+| ------------- | ----------- | ------- |
+| id | ID of the associated card | Any Integer Greater than zero. Needs exact number in search |
+| title | The title of the card | String exactly or similar to its title |
+| totalInDeck | Number of associated cards in deck | Any Integer Greater than zero. Needs exact number in search |
