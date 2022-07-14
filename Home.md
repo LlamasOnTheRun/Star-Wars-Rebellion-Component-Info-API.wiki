@@ -14,11 +14,11 @@ We encourage you to explore our code, upcoming features in the projects tab, and
 
 # Special Shoutout
 
-# Contributors
-
-Your git tag and name could be here if you contribute! Check out our [contribute page](url)!
-
 I would like to thank the below people for helping me see this application to fruition. I hope you learned a lot during the initial project creation, as I certainly did:
 
 * Alex Rojas @[alexrojas431](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-API/commits?author=alexrojas431)
 * Charles Alms @[hifly01](https://github.com/hifly01)
+
+# Contributors
+
+Your git tag and name could be here if you contribute! Check out our [contribute page](url) to learn how!
