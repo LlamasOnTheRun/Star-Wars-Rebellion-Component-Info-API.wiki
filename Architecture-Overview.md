@@ -6,7 +6,7 @@ The above diagram gives you a simplistic view of how the project is organized. W
 
 ### Controllers
 
-Our [controllers](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/tree/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/controllers) is what has our endpoints for the application. All our endpoints should have a base path "/components/*" with its URI appended at the end. You will find our full list of endpoints in our [https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/utils/APIConstants.java#L8-L27](constants file).
+Our [controllers](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/tree/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/controllers) is what has our endpoints for the application. All our endpoints should have a base path "/components/*" with its URI appended at the end. You will find our full list of endpoints in our [constants file](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/utils/APIConstants.java#L8-L27). Each controller has two endpoints: a fetch all and a data search endpoint (For [example](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/controllers/LeaderController.java#L27-L38), leaders controller has two endpoints for each scenerio). 
 
 ### Entities
 
