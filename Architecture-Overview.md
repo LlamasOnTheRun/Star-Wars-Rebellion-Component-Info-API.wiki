@@ -37,7 +37,7 @@ Admittedly, this design for specification was borrowed from [Iram Butt's](https:
 
 ### Repository
 
-Description
+Our [repositories](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/tree/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/repositories) is what creates our table in H2 DB and enables JPA features. There is little variety in these interfaces as a ["findAll(Specification<Entity>)"](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/repositories/MissionCardRepository.java#L12) should only be available.
 
 ### Local H2 Database
 
