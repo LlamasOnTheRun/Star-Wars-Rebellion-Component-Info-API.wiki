@@ -29,7 +29,11 @@ Note, Java objects that are used to group values for a given entity are found [h
 
 ### Specification
 
-Description
+Our [specification classes](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/tree/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/specification) is what allows us to define the search criteria (Using Criteria API under the hood) for a given DB query. This is regulated based on the request object for a given endpoint. We felt a request object was better suited for specification versus the entity itself so we can make more complex search requests in future. 
+
+Each request value is checked for a [null, blank, or > zero scenario](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/specification/UnitSpecification.java#L25) if applicable. If a request value is found  properly populated, it will be added to the search through [predicate and criteria builder](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/specification/UnitSpecification.java#L56). Most of these additions are "equals to" cases, however, updates can be made for more advanced queries. 
+
+Admittedly, this design for specification was borrowed from [Iram Butt's](https://www.appsdeveloperblog.com/author/irambutt/) article [Specification & Predicate: Advance Search and Filtering in JPA](https://www.appsdeveloperblog.com/specification-predicate-advance-search-and-filtering-in-jpa/) and provided us great guidance when implementing specification. I encourage you to give it a read to learn more about this design pattern. 
 
 ### Repository
 
