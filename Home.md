@@ -10,7 +10,7 @@ This API is mainly focused on information on the game components for board game 
 
 We also draw associations between various components with JPA, such as providing leaders alongside mission cards, do to assignment giving a bonus value. This can be seen as well for systems and regions as well, as these grouping provide a idea of how the map will look like.
 
-We encourage you to explore our code, upcoming features in the projects tab, and git issues to understand or provide feedback on current issues with repo. 
+We encourage you to explore our code, upcoming features in the projects tab, and git issues to understand or provide feedback on current issues within repo. 
 
 # Special Shoutout
 
