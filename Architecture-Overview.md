@@ -21,7 +21,11 @@ If you wish to see a special edge case search value for a given request, let us 
 
 ### Entities
 
-Description
+The [entities](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/tree/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/dao/entities) for our application define how our tables are organized in our H2 and how relationships are formed between other entities. Let's take the [System entity](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/dao/entities/System.java) as a example. All our entities have an [id](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/dao/entities/System.java#L19) associated with it based on when it was created in our H2DataLoader. We also can define how various entities relate to one another. In our example, each System has a neighboring System and belongs to a certain Region. We define this with JPA annotations like [@ManyToOne](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/dao/entities/System.java#L21) due to many System's belonging to one Region and [@OneToOne](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/blob/6eb3fd65dd1f7b083c33d4943d1272e0e692cf95/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/dao/entities/embeddables/SystemMapping.java#L14) given that a System have another System for each direction.
+
+These types of relationships can be found for many other entities, which often creates complex JSON responses that become data rich enough to solve many use cases. We are certain that these relationships will grow in number over time (For example, a case could be made to provide Units produced or mentioned in Action Cards or Mission Cards).
+
+Note, Java objects that are used to group values for a given entity are found [here](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/tree/main/Component-Info-API/src/main/java/com/starwars/rebellion/ComponentInfoAPI/dao/entities/embeddables). We felt it was wise to separate these types of objects to another folder to give further clarity on how our dao's (Data Access Objects) are used. 
 
 ### Specification
 
