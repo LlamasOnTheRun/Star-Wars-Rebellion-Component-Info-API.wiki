@@ -7,4 +7,12 @@ Be sure to set up the project with the root directory being "Component-Info-API"
 
 We currently use InteliJ IDE to run and test our projects locally. It is recommended to use this IDE when working with this project so we can help troubleshot issues we commonly see
 
-If everything is downloaded correctly, run `./gradlew clean build` and a message of `BUILD SUCCESSFUL` should appear. This command will remove any build folders previously generated and run our unit test cases.
+If everything is downloaded correctly, run `./gradlew clean build` and a message of `BUILD SUCCESSFUL` should appear. This command will remove any build folders previously generated, download dependencies we use in our project, and run our unit test cases.
+
+At this point, we can now run our application in local. We use InteliJ Application configuration to run our project. The config should look like the below:
+
+![image](https://user-images.githubusercontent.com/49294244/180119179-6e5a6a1c-ddf9-43af-8aa5-0a07c679e361.png)
+
+If you config is set up properly, you should be able to see logs appear with message `Started ComponentInfoApiApplication in X.X seconds`. Below is a visual example
+
+![image](https://user-images.githubusercontent.com/49294244/180119746-f5c1b0c0-b102-4a65-8199-1e969716ede1.png)
