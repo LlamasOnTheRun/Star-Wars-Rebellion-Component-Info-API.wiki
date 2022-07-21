@@ -16,3 +16,5 @@ At this point, we can now run our application in local. We use InteliJ Applicati
 If you config is set up properly, you should be able to see logs appear with message `Started ComponentInfoApiApplication in X.X seconds`. Below is a visual example
 
 ![image](https://user-images.githubusercontent.com/49294244/180119746-f5c1b0c0-b102-4a65-8199-1e969716ede1.png)
+
+From here, you should be able to invoke HTTP requests to the localhost instance on port 8080. We personally use the tool Postman to make these requests.
