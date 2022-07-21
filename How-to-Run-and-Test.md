@@ -20,5 +20,4 @@ If you config is set up properly, you should be able to see logs appear with mes
 From here, you should be able to invoke HTTP requests to the localhost instance on port 8080. The URL domain would be `localhost:8080` in this case. We personally use the tool Postman to make these requests. To see what endpoints are available, see our [Endpoints](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/wiki/Endpoints) wiki page and explore! Below is a visual example of a few HTTP calls:
 
 ![image](https://user-images.githubusercontent.com/49294244/180121462-f14c6036-7f0f-4b5b-9b34-e0cf2a4a2ca6.png)
-
-
+![image](https://user-images.githubusercontent.com/49294244/180122211-62cebf9c-c839-4ca6-aec1-cdce7d295c16.png)
