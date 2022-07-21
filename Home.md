@@ -5,8 +5,8 @@ This API is mainly focused on information on the game components for board game 
 * Map Information (Such as Systems and Regions groupings)
 * Leaders skill set
 * Card Data (Objective Cards, Mission Cards, etc)
-* Miniature Unit Information (Health, Red/Black Die value, etc)
-* Ring Data
+* Miniature Unit Information (Health, Red/Black Die Attack Values, etc)
+* So much more!
 
 We also draw associations between various components with JPA, such as providing leaders alongside mission cards, do to assignment giving a bonus value. This can be seen as well for systems and regions as well, as these grouping provide a idea of how the map will look like.
 
