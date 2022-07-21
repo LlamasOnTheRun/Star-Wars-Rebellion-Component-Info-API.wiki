@@ -1,4 +1,4 @@
-The API will need a few tools to be downloaded in order to run
+The API will need a few tools to be downloaded in order to run:
 
 * JDK 16
 * Gradle v7.1.1
@@ -13,8 +13,12 @@ At this point, we can now run our application in local. We use InteliJ Applicati
 
 ![image](https://user-images.githubusercontent.com/49294244/180119179-6e5a6a1c-ddf9-43af-8aa5-0a07c679e361.png)
 
-If you config is set up properly, you should be able to see logs appear with message `Started ComponentInfoApiApplication in X.X seconds`. Below is a visual example
+If you config is set up properly, you should be able to see logs appear with message `Started ComponentInfoApiApplication in X.X seconds`. Below is a visual example:
 
 ![image](https://user-images.githubusercontent.com/49294244/180119746-f5c1b0c0-b102-4a65-8199-1e969716ede1.png)
 
-From here, you should be able to invoke HTTP requests to the localhost instance on port 8080. We personally use the tool Postman to make these requests.
+From here, you should be able to invoke HTTP requests to the localhost instance on port 8080. The URL domain would be `localhost:8080` in this case. We personally use the tool Postman to make these requests. To see what endpoints are available, see our [Endpoints](https://github.com/LlamasOnTheRun/Star-Wars-Rebellion-Component-Info-API/wiki/Endpoints) wiki page and explore! Below is a visual example of a few HTTP calls:
+
+![image](https://user-images.githubusercontent.com/49294244/180121462-f14c6036-7f0f-4b5b-9b34-e0cf2a4a2ca6.png)
+
+
