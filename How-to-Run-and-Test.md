@@ -5,11 +5,16 @@ The API will need a few tools to be downloaded in order to run:
 
 Be sure to set up the project with the root directory being "Component-Info-API", as the gradle build dependencies are located here
 
-We currently use InteliJ IDE to run and test our projects locally. It is recommended to use this IDE when working with this project so we can help troubleshot issues we commonly see
+We currently use Intellij IDE to run and test our projects locally. It is recommended to use this IDE when working with this project so we can help troubleshot issues we commonly see
 
 If everything is downloaded correctly, run `./gradlew clean build` and a message of `BUILD SUCCESSFUL` should appear. This command will remove any build folders previously generated, download dependencies we use in our project, and run our unit test cases.
 
-At this point, we can now run our application in local. We use InteliJ Application configuration to run our project. The config should look like the below:
+If you wish to see all unit test cases being executed only, you can run `./gradlew test`. There are +300 test cases available to see. Below is a example of command in Intellij:
+
+![image](https://user-images.githubusercontent.com/49294244/180123805-02d66fa5-7d5f-4b1b-a655-36c5dd6c3385.png)
+
+
+At this point, we can now run our application in local. We use Intellij Application configuration to run our project. The config should look like the below:
 
 ![image](https://user-images.githubusercontent.com/49294244/180119179-6e5a6a1c-ddf9-43af-8aa5-0a07c679e361.png)
 
