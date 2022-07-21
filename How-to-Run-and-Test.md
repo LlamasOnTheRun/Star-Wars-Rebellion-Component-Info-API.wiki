@@ -21,3 +21,41 @@ From here, you should be able to invoke HTTP requests to the localhost instance 
 
 ![image](https://user-images.githubusercontent.com/49294244/180121462-f14c6036-7f0f-4b5b-9b34-e0cf2a4a2ca6.png)
 ![image](https://user-images.githubusercontent.com/49294244/180122211-62cebf9c-c839-4ca6-aec1-cdce7d295c16.png)
+![image](https://user-images.githubusercontent.com/49294244/180122491-15c074e4-117e-4f95-8baa-3557c89b7a5b.png)
+
+Below is a text representation of the above request:
+
+```
+POST /components/leaders HTTP/1.1
+Content-Type: application/json
+User-Agent: PostmanRuntime/7.29.0
+Accept: */*
+Postman-Token: 341186e6-df6f-49b4-a739-1690c0803a91
+Host: localhost:8080
+Accept-Encoding: gzip, deflate, br
+Connection: keep-alive
+Content-Length: 60
+ 
+{
+"faction": "IMPERIAL",
+"startingLeader": true
+}
+ 
+HTTP/1.1 200 OK
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Type: application/json
+Transfer-Encoding: chunked
+Date: Thu, 21 Jul 2022 03:16:13 GMT
+Keep-Alive: timeout=60
+Connection: keep-alive
+ 
+[{"id":16,"name":"General Tagge","rank":"GENERAL","groundTacticDraw":2,...
+```
